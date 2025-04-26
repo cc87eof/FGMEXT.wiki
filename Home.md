@@ -3,3 +3,7 @@
 * copied all cal files to date into the calibration folder on SSD
 * copied all 2001 C1 BS files to tmp folder before scp  
 `find /cluster/data/raw/2001 -name "C1_??????_B.BS" -exec cp {} . \;`
+* added files for 2002
+* tar syntax for creating archive  
+`tar -czvf C1hk.tar.gz ./hk/C1*`
+
