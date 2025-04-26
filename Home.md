@@ -4,9 +4,9 @@
 * copied all 2001 C1 BS files to tmp folder before scp  
 `find /cluster/data/raw/2001 -name "C1_??????_B.BS" -exec cp {} . \;`
 * added files for 2002
-* tar syntax for creating archive  
+* tar syntax for creating archive
 `tar -czvf C1hk.tar.gz ./hk/C1*`
 * check contents
 `tar -tvf C1hk.tar.gz`
-* extract into the original subfolder  
+* extract into the original subfolder
 `tar -xvf C1hk.tar.gz`
