@@ -6,4 +6,7 @@
 * added files for 2002
 * tar syntax for creating archive  
 `tar -czvf C1hk.tar.gz ./hk/C1*`
-
+* check contents
+`tar -tvf C1hk.tar.gz`
+* extract into the original subfolder  
+`tar -xvf C1hk.tar.gz`
